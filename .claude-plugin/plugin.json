@@ -1,0 +1,14 @@
+{
+  "name": "reverse",
+  "version": "1.0.0",
+  "description": "Reverse engineer Android apps from the APK: find what an app checks, predicts and switches on about you, with file-and-line evidence. Static only. Builds on REA.",
+  "author": {
+    "name": "Saif Khamis",
+    "url": "https://github.com/saifkhamis"
+  },
+  "homepage": "https://github.com/saifkhamis/reverse",
+  "repository": "https://github.com/saifkhamis/reverse",
+  "license": "MIT",
+  "keywords": ["reverse-engineering", "android", "apk", "privacy", "decompiler", "jadx"],
+  "skills": "./skills"
+}

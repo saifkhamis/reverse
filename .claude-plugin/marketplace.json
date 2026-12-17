@@ -1,0 +1,27 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "reverse",
+  "description": "Android app teardowns with Claude Code, built on REA.",
+  "owner": {
+    "name": "Saif Khamis",
+    "url": "https://github.com/saifkhamis"
+  },
+  "plugins": [
+    {
+      "name": "reverse",
+      "description": "Reverse engineer Android apps from the APK: what an app checks, predicts and switches on about you, with file-and-line evidence.",
+      "source": "./",
+      "category": "development"
+    },
+    {
+      "name": "rea",
+      "description": "REA by morluto: decompile methods, trace references and check signatures. The reverse skill uses it for exact lookups.",
+      "source": {
+        "source": "npm",
+        "package": "rea-agents",
+        "version": "7.0.0"
+      },
+      "category": "development"
+    }
+  ]
+}

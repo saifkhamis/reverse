@@ -23,9 +23,6 @@ From Uber's Android app (4.661.10004), static analysis only:
   mock-GPS status to the ride request. It sits in Uber's fraud code and is added
   after the price is set. Nothing in the app uses it to set prices.
 
-All of these are server-controlled: the app holds the default, Uber decides who
-gets what.
-
 ## What you get
 
 One command, `decompile.sh`, takes an `.apk`, `.xapk`, `.apks` or `.apkm` and writes:
